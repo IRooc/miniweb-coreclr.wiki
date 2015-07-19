@@ -6,7 +6,7 @@ the in command line clone this repository
 
 ##MAC/Linux
 On Linux/Mac in beta 7 you still have to restore using the mono branch so from the root directory
-* dnvm install latest -u - mono
+* dnvm install latest -u -a mono
 * dnu restore
 * dnvm install latest -u -r coreclr -arch x64 -a core
 * dnx test/TestWeb kestrel 
