@@ -1,2 +1,2 @@
 ---
-copyright IRooc twitter.com/irooc
+IRooc twitter.com/irooc
