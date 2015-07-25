@@ -11,7 +11,7 @@ On Linux/Mac in beta 7 you still have to restore using the mono branch so from t
 * dnvm install latest -u -r coreclr -arch x64 -a core
 * dnx test/TestWeb kestrel 
 
-The dnu restore on the coreclr runtime seems to work but stalls or takes very long. The mono path seems to work fine
+The dnu restore on the coreclr runtime seems to work but stalls or takes very long, if you break and restart multiple times (And I mean a lot of times) then it will work without the mono runtime. The mono path seems to work fine
 
 ##Windows
 For windows just do:
