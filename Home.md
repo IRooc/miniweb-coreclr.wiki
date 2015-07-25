@@ -5,7 +5,7 @@ the in command line clone this repository
 * git clone https://github.com/IRooc/miniweb-coreclr.git
 
 ##MAC/Linux
-On Linux/Mac in beta 7 you still have to restore using the mono branch so from the root directory
+On Linux/Mac in beta 7 you have to restore using the mono branch to be faster, so from the root directory
 * dnvm install latest -u -a mono
 * dnu restore
 * dnvm install latest -u -r coreclr -arch x64 -a core
