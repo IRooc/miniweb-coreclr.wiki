@@ -13,7 +13,6 @@ On Linux/Mac in beta 7 you can restore from coreclr dnx so in the project folder
 
 Currently on mac and linux, embedded files larger than 4k are not supported. The easiest way to use the edit functionality on these platforms is to remove the ```"resource":"..."``` line from the project.json of the MiniWeb.Core project. And then add a link in the test/TestWeb/wwwroot folder ```ln -s ../../../src/MiniWeb.Core/Resources/ miniweb-resource```
 
-The dnu restore on the coreclr runtime seems to work but stalls or takes very long, if you break and restart multiple times (And I mean a lot of times) then it will work without the mono runtime. The mono path seems to work fine
 
 ##Windows
 For windows just do:
