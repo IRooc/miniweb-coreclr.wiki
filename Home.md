@@ -3,13 +3,15 @@ Follow basic installation from https://github.com/aspnet/Home repo
 
 the in command line clone this repository
 * git clone https://github.com/IRooc/miniweb-coreclr.git
+* cd miniweb-coreclr
 
 ##MAC/Linux
-On Linux/Mac in beta 7 you have to restore using the mono branch to be faster, so from the root directory
-* dnvm install latest -u -a mono
+On Linux/Mac in beta 7 you can restore from coreclr dnx so in the project folder:
+* dnvm install latest -r coreclr
 * dnu restore
-* dnvm install latest -u -r coreclr -arch x64 -a core
-* dnx test/TestWeb kestrel 
+* dnx -p test/TestWeb kestrel 
+
+Currently on mac and linux, embedded files larger than 4k are not supported. The easiest way to use the edit functionality on these platforms is to remove the ```"resource":"..."``` line from the project.json of the MiniWeb.Core project. And then add a link in the test/TestWeb/wwwroot folder ```ln -s ../../../src/MiniWeb.Core/Resources/ miniweb-resource```
 
 The dnu restore on the coreclr runtime seems to work but stalls or takes very long, if you break and restart multiple times (And I mean a lot of times) then it will work without the mono runtime. The mono path seems to work fine
 
