@@ -11,7 +11,7 @@ On Linux/Mac in beta 7 you can restore from coreclr dnx so in the project folder
 * dnu restore
 * dnx -p test/TestWeb/ kestrel 
 
-Currently on mac and linux, embedded files larger than 4k are not supported. The easiest way to use the edit functionality on these platforms is to remove the ```"resource":"..."``` line from the project.json of the MiniWeb.Core project. And then add a link in the test/TestWeb/wwwroot folder ```ln -s ../../../src/MiniWeb.Core/Resources/ miniweb-resource```
+Currently on mac and linux, embedded files larger than 4k are not supported. The easiest way to use the edit functionality on these platforms is to add a link in the test/TestWeb/wwwroot folder ```ln -s ../../../src/MiniWeb.Core/Resources/ miniweb-resource``` this way the files will be handled by the static file handler
 
 
 ##Windows
